@@ -1,0 +1,24 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-kazan" x1="120" y1="90" x2="1060" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="44" fill="url(#bg-kazan)"/>
+  <circle cx="194" cy="628" r="138" fill="#FFF7ED"/>
+  <circle cx="998" cy="168" r="116" fill="#E0F2FE"/>
+  <rect x="110" y="112" width="980" height="576" rx="38" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="8"/>
+  <rect x="290" y="238" width="620" height="316" rx="44" fill="#F8FAFC" stroke="#334155" stroke-width="18"/>
+  <rect x="362" y="302" width="476" height="84" rx="24" fill="#DBEAFE"/>
+  <circle cx="824" cy="258" r="64" fill="#F8FAFC" stroke="#94A3B8" stroke-width="14"/>
+  <path d="M824 258L854 228" stroke="#F97316" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="824" cy="258" r="12" fill="#0F172A"/>
+  <path d="M290 394H910" stroke="#334155" stroke-width="18"/>
+  <path d="M408 552V630" stroke="#334155" stroke-width="22" stroke-linecap="round"/>
+  <path d="M792 552V630" stroke="#334155" stroke-width="22" stroke-linecap="round"/>
+  <path d="M928 328H1010V492H928" stroke="#334155" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M184 344H290" stroke="#CBD5E1" stroke-width="18" stroke-linecap="round"/>
+  <rect x="164" y="144" width="276" height="52" rx="26" fill="#0F172A"/>
+  <text x="302" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">KAZAN SISTEMLERI</text>
+</svg>

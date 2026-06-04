@@ -1,0 +1,23 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-sihhi" x1="140" y1="120" x2="1060" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="44" fill="url(#bg-sihhi)"/>
+  <circle cx="214" cy="636" r="132" fill="#E0F2FE"/>
+  <circle cx="980" cy="160" r="120" fill="#FFF7ED"/>
+  <rect x="110" y="112" width="980" height="576" rx="38" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="8"/>
+  <path d="M320 280H672C756 280 824 348 824 432V446" stroke="#334155" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M320 280V214H470" stroke="#334155" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M452 246V392" stroke="#334155" stroke-width="34" stroke-linecap="round"/>
+  <path d="M388 392H516" stroke="#334155" stroke-width="34" stroke-linecap="round"/>
+  <path d="M776 448C776 525 720 592 650 592C688 516 688 478 650 424C720 424 776 371 776 448Z" fill="#0EA5E9"/>
+  <path d="M652 424C614 478 614 516 652 592C582 592 526 525 526 448C526 371 582 312 652 312C614 366 614 390 652 424Z" fill="#38BDF8"/>
+  <circle cx="452" cy="392" r="52" fill="#F97316"/>
+  <path d="M248 534H466" stroke="#CBD5E1" stroke-width="16" stroke-linecap="round"/>
+  <path d="M760 220H956" stroke="#CBD5E1" stroke-width="16" stroke-linecap="round"/>
+  <rect x="164" y="144" width="244" height="52" rx="26" fill="#0F172A"/>
+  <text x="286" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">SIHHI TESISAT</text>
+</svg>

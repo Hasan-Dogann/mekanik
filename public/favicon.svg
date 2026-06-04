@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="starBlue" x1="17" y1="9" x2="46" y2="54" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.55" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="ringOrange" x1="13" y1="39" x2="54" y2="24" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EA580C"/>
+      <stop offset="0.55" stop-color="#F97316"/>
+      <stop offset="1" stop-color="#FACC15"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(32 31) rotate(90) scale(24)">
+      <stop stop-color="#0F172A" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="16" fill="#0F172A"/>
+  <circle cx="32" cy="32" r="24" fill="url(#glow)"/>
+
+  <path
+    d="M32 10.5L36.9 24.8H52.1L39.8 33.6L44.5 48.8L32 39.9L19.5 48.8L24.2 33.6L11.9 24.8H27.1L32 10.5Z"
+    fill="url(#starBlue)"
+    stroke="#0B1F63"
+    stroke-width="1.5"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M15 41.5C22.8 34.6 33 31 49.4 29.4C43.6 33 39.6 36 35.6 40.8C30.8 46.5 25.2 50.3 18.3 52C15.9 52.6 13.8 52.1 12.9 50.9C12.1 49.7 12.6 47.6 15 41.5Z"
+    fill="url(#ringOrange)"
+  />
+
+  <path
+    d="M16.8 42.4C23.8 36.9 33.4 33.9 47 32.5"
+    stroke="#FDE68A"
+    stroke-width="1.4"
+    stroke-linecap="round"
+    opacity="0.85"
+  />
+
+  <path
+    d="M32 24.5V37.5M25.5 31H38.5"
+    stroke="#F8FAFC"
+    stroke-width="1.8"
+    stroke-linecap="round"
+  />
+</svg>

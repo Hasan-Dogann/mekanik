@@ -1,0 +1,21 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-yerden" x1="130" y1="100" x2="1040" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7ED"/>
+      <stop offset="1" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="44" fill="url(#bg-yerden)"/>
+  <circle cx="228" cy="172" r="118" fill="#FFFFFF"/>
+  <circle cx="986" cy="648" r="146" fill="#E0F2FE"/>
+  <rect x="110" y="112" width="980" height="576" rx="38" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="8"/>
+  <rect x="258" y="240" width="688" height="318" rx="34" fill="#F8FAFC" stroke="#334155" stroke-width="18"/>
+  <path d="M326 316H714C766 316 808 358 808 410C808 462 766 504 714 504H326" stroke="#F97316" stroke-width="20" stroke-linecap="round"/>
+  <path d="M326 360H668C720 360 762 402 762 454C762 506 720 548 668 548H326" stroke="#FB923C" stroke-width="20" stroke-linecap="round"/>
+  <path d="M880 254V554" stroke="#334155" stroke-width="18" stroke-linecap="round"/>
+  <rect x="840" y="298" width="82" height="120" rx="22" fill="#DBEAFE" stroke="#0EA5E9" stroke-width="12"/>
+  <path d="M850 462C878 428 924 428 952 462" stroke="#FDBA74" stroke-width="16" stroke-linecap="round"/>
+  <path d="M854 512C882 478 928 478 956 512" stroke="#F97316" stroke-width="16" stroke-linecap="round"/>
+  <rect x="164" y="144" width="258" height="52" rx="26" fill="#0F172A"/>
+  <text x="293" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">YERDEN ISITMA</text>
+</svg>

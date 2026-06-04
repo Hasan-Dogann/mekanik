@@ -1,0 +1,24 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-kombi" x1="130" y1="110" x2="1040" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="44" fill="url(#bg-kombi)"/>
+  <circle cx="208" cy="180" r="118" fill="#FFF7ED"/>
+  <circle cx="980" cy="634" r="142" fill="#E0F2FE"/>
+  <rect x="110" y="112" width="980" height="576" rx="38" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="8"/>
+  <rect x="352" y="182" width="498" height="430" rx="44" fill="#F8FAFC" stroke="#334155" stroke-width="18"/>
+  <rect x="420" y="252" width="362" height="86" rx="24" fill="#DBEAFE"/>
+  <circle cx="720" cy="446" r="70" fill="#FFF7ED" stroke="#F97316" stroke-width="16"/>
+  <path d="M720 404C694 434 686 468 706 492C718 507 730 516 742 536C764 506 792 486 792 446C792 402 756 372 720 404Z" fill="#F97316"/>
+  <circle cx="476" cy="446" r="30" fill="#0EA5E9"/>
+  <circle cx="560" cy="446" r="30" fill="#0EA5E9"/>
+  <path d="M454 612V678" stroke="#334155" stroke-width="24" stroke-linecap="round"/>
+  <path d="M578 612V678" stroke="#334155" stroke-width="24" stroke-linecap="round"/>
+  <path d="M702 612V678" stroke="#334155" stroke-width="24" stroke-linecap="round"/>
+  <path d="M826 612V678" stroke="#334155" stroke-width="24" stroke-linecap="round"/>
+  <rect x="164" y="144" width="278" height="52" rx="26" fill="#0F172A"/>
+  <text x="303" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">KOMBI SISTEMLERI</text>
+</svg>

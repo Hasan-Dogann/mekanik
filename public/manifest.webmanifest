@@ -1,0 +1,18 @@
+{
+  "name": "Yıldız Mekanik",
+  "short_name": "Yıldız Mekanik",
+  "description": "Kağızman ve Kars çevresinde doğalgaz, tesisat, kombi, klima, kazan sistemleri ve yerden ısıtma hizmetleri.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
