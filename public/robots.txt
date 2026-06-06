@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://yildizmekanik.com.tr/sitemap.xml
