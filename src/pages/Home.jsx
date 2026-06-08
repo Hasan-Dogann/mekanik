@@ -3,6 +3,7 @@ import ContactSection from "../components/ContactSection";
 import FaqSection from "../components/FaqSection";
 import HeroSection from "../components/HeroSection";
 import LocalCoverageSection from "../components/LocalCoverageSection";
+import LocalSearchSection from "../components/LocalSearchSection";
 import SeoHead from "../components/SeoHead";
 import Services from "./Services";
 import { seoDefaults, serviceCategories, siteSettings } from "../data/siteContent";
@@ -28,6 +29,7 @@ function Home() {
       <HeroSection />
       <AboutSection />
       <LocalCoverageSection />
+      <LocalSearchSection />
       <Services isHomepage />
       <FaqSection />
       <ContactSection />

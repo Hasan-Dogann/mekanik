@@ -1,6 +1,11 @@
 import { Link } from "react-router-dom";
 import SeoHead from "../components/SeoHead";
-import { seoDefaults, serviceCategories, services, siteSettings } from "../data/siteContent";
+import {
+  seoDefaults,
+  serviceCategories,
+  services,
+  siteSettings,
+} from "../data/siteContent";
 import {
   buildBreadcrumbSchema,
   buildLocalBusinessSchema,
@@ -8,11 +13,11 @@ import {
 } from "../utils/structuredData";
 
 function Services({ isHomepage = false }) {
-  const visibleServices = isHomepage ? services.slice(0, 4) : services;
+  const visibleServices = services;
 
   const sectionIntro = isHomepage
-    ? "Kağızman ve Kars çevresinde sunduğumuz doğalgaz, sıhhi tesisat, kombi, klima, kazan ve yerden ısıtma hizmetlerini aşağıda inceleyebilirsiniz."
-    : "Konut, iş yeri ve proje bazlı alanlarda uyguladığımız mekanik hizmet başlıklarını detaylarıyla inceleyebilir; ihtiyacınıza uygun çözüm için bizimle iletişime geçebilirsiniz.";
+    ? "Kağızman ve Kars çevresinde sunduğumuz doğalgaz tesisatı, su tesisatı, sıhhi tesisat, petek döşeme, kombi alt yapısı, klima, kazan ve yerden ısıtma hizmetlerini aşağıda inceleyebilirsiniz."
+    : "Kağızman'da en sık aranan tesisat ve mekanik hizmet başlıklarını açık şekilde listeliyoruz. İhtiyacınıza uygun sayfaya geçerek ilgili hizmet detaylarını ve uygulama kapsamını doğrudan inceleyebilirsiniz.";
 
   return (
     <section
@@ -23,8 +28,8 @@ function Services({ isHomepage = false }) {
     >
       {!isHomepage && (
         <SeoHead
-          title={`Kağızman Kars Hizmetlerimiz | ${siteSettings.companyName}`}
-          description="Doğalgaz tesisatı, sıhhi tesisat, kat kaloriferi, klima sistemleri, kombi sistemleri, kazan sistemleri ve yerden ısıtma hizmetlerimizi inceleyin."
+          title={`Kağızman Tesisat Hizmetleri | ${siteSettings.companyName}`}
+          description="Kağızman doğalgaz tesisatı, su tesisatı, sıhhi tesisat, petek döşeme, kombi alt yapısı ve yerden ısıtma hizmetlerimizi inceleyin."
           keywords={[...seoDefaults.keywords, ...serviceCategories]}
           structuredData={[
             buildLocalBusinessSchema(),
@@ -45,8 +50,8 @@ function Services({ isHomepage = false }) {
 
           <h1 className="mb-4 text-2xl font-bold text-slate-900 md:text-4xl">
             {isHomepage
-              ? "Kağızman ve Kars için sunduğumuz hizmetler"
-              : "İhtiyaca uygun mekanik ve tesisat çözümleri"}
+              ? "Kağızman için sunduğumuz tesisat ve mekanik hizmetler"
+              : "Kağızman'da aranan tesisat hizmetleri"}
           </h1>
 
           <p className="mx-auto max-w-3xl text-sm leading-7 text-slate-600 md:text-base">
@@ -72,7 +77,7 @@ function Services({ isHomepage = false }) {
                 <div className="relative h-[220px] overflow-hidden bg-slate-950">
                   <img
                     src={item.mediaUrl}
-                    alt={`${item.title} hizmet görseli`}
+                    alt={`${item.searchTitle} hizmet görseli`}
                     className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                     loading="lazy"
                     decoding="async"
@@ -87,6 +92,10 @@ function Services({ isHomepage = false }) {
                 </div>
 
                 <div className="flex flex-1 flex-col p-5">
+                  <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-orange-500">
+                    {item.searchTitle}
+                  </p>
+
                   <h2 className="mb-3 text-lg font-semibold leading-snug text-slate-900">
                     {item.title}
                   </h2>
@@ -103,7 +112,7 @@ function Services({ isHomepage = false }) {
 
                   <div className="mt-auto flex items-center justify-between">
                     <span className="text-sm font-semibold text-orange-500 group-hover:underline">
-                      Detayı Gör
+                      Detayları Gör
                     </span>
                     <span className="text-slate-400 transition group-hover:text-orange-500">
                       →
@@ -115,14 +124,14 @@ function Services({ isHomepage = false }) {
           ))}
         </div>
 
-        {isHomepage && services.length > 4 && (
+        {isHomepage && (
           <div className="mt-8 text-center">
             <Link
               to="/hizmetler"
               className="inline-flex items-center justify-center rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
               style={{ color: "#ffffff" }}
             >
-              Tümünü Gör
+              Tüm Hizmetleri Gör
             </Link>
           </div>
         )}

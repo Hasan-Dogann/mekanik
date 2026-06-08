@@ -89,10 +89,10 @@ function Header() {
           <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-4">
             {navigationLinks.map((link) => (
               <Link
-              key={link.to}
-              to={link.to}
-              onClick={() => setIsMenuOpen(false)}
-              className={`rounded-2xl px-4 py-3 text-sm font-medium transition ${
+                key={link.to}
+                to={link.to}
+                onClick={() => setIsMenuOpen(false)}
+                className={`rounded-2xl px-4 py-3 text-sm font-medium transition ${
                   isActivePath(link.to)
                     ? "bg-white/10 text-white"
                     : "text-slate-300 hover:bg-white/5 hover:text-white"

@@ -13,12 +13,12 @@ function Contact() {
   return (
     <section className="min-h-screen bg-slate-100 px-4 py-14 md:px-6">
       <SeoHead
-        title={`Kağızman Kars İletişim | ${siteSettings.companyName}`}
-        description="Kağızman ve Kars çevresindeki doğalgaz, tesisat, kombi, klima ve yerden ısıtma işleriniz için Yıldız Mekanik ile iletişime geçin."
+        title={`Kağızman Tesisat İletişim | ${siteSettings.companyName}`}
+        description="Kağızman'daki doğalgaz tesisatı, su tesisatı, sıhhi tesisat ve petek döşeme işleriniz için Yıldız Mekanik ile iletişime geçin."
         keywords={[
           "Kağızman tesisat iletişim",
-          "Kars doğalgaz ustası telefon",
-          "Kağızman kombi tesisat numarası",
+          "Kağızman doğalgaz ustası telefon",
+          "Kağızman su tesisatçısı numarası",
         ]}
         structuredData={[
           buildLocalBusinessSchema(),
@@ -40,9 +40,9 @@ function Contact() {
           </h1>
 
           <p className="mx-auto max-w-2xl text-base leading-8 text-slate-600 md:text-lg">
-            Doğalgaz, sıhhi tesisat, kombi, klima, kazan sistemleri ve yerden
-            ısıtma ihtiyaçlarınız için telefon ve WhatsApp üzerinden hızlıca
-            bilgi alabilirsiniz.
+            Doğalgaz tesisatı, su tesisatı, kombi, klima, kazan sistemleri ve
+            yerden ısıtma ihtiyaçlarınız için telefon ve WhatsApp üzerinden
+            hızlıca bilgi alabilirsiniz.
           </p>
         </div>
 

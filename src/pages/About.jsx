@@ -15,13 +15,13 @@ function About() {
   return (
     <section className="min-h-screen bg-slate-100 px-4 py-14 md:px-6 md:py-16">
       <SeoHead
-        title={`Kağızman Kars Hakkımızda | ${siteSettings.companyName}`}
-        description="Yıldız Mekanik hakkında bilgi alın. Kağızman ve Kars çevresinde doğalgaz, sıhhi tesisat, kombi, klima, kazan sistemleri ve yerden ısıtma alanlarında hizmet veriyoruz."
+        title={`Kağızman Tesisat Hakkımızda | ${siteSettings.companyName}`}
+        description="Yıldız Mekanik hakkında bilgi alın. Kağızman'da doğalgaz tesisatı, su tesisatı, sıhhi tesisat, petek döşeme ve ısıtma sistemlerinde hizmet veriyoruz."
         keywords={[
-          "Kağızman mekanik firması",
-          "Kars tesisat firması",
+          "Kağızman tesisat firması",
           "Kağızman doğalgaz ustası",
-          "Kars kombi ve tesisat hizmeti",
+          "Kağızman su tesisatçısı",
+          "Kars tesisat firması",
         ]}
         structuredData={[
           buildLocalBusinessSchema(),

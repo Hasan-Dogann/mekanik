@@ -1,4 +1,9 @@
-import { localHighlights, serviceAreas, serviceCategories, siteSettings } from "../data/siteContent";
+import {
+  localHighlights,
+  serviceAreas,
+  serviceCategories,
+  siteSettings,
+} from "../data/siteContent";
 
 function LocalCoverageSection() {
   return (
@@ -10,13 +15,14 @@ function LocalCoverageSection() {
               Kağızman / Kars Hizmet Alanı
             </p>
             <h2 className="max-w-3xl text-2xl font-bold text-slate-900 md:text-4xl">
-              Bölgede aranan tüm temel mekanik ve tesisat işleri için tek noktadan çözüm
+              Bölgede aranan temel tesisat ve mekanik işler için tek noktadan çözüm
             </h2>
             <p className="mt-5 max-w-3xl text-base leading-8 text-slate-600 md:text-lg">
-              {siteSettings.companyName}; Kağızman, Kars ve yakın çevrede doğalgaz,
-              sıhhi tesisat, kombi, klima, kazan ve yerden ısıtma gibi birbiriyle
-              ilişkili sistemleri birlikte ele alır. Bu sayede uygulama süreci daha
-              planlı ilerler, farklı işler arasında kopukluk oluşmaz.
+              {siteSettings.companyName}; Kağızman, Kars ve yakın çevrede
+              doğalgaz tesisatı, su tesisatı, sıhhi tesisat, kombi, klima, kazan
+              ve yerden ısıtma gibi birbiriyle ilişkili sistemleri birlikte ele
+              alır. Bu sayede uygulama süreci daha planlı ilerler, farklı işler
+              arasında kopukluk oluşmaz.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://yildizmekanik.com.tr/</loc>
     <changefreq>weekly</changefreq>
@@ -15,8 +14,50 @@
 
   <url>
     <loc>https://yildizmekanik.com.tr/hizmetler</loc>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://yildizmekanik.com.tr/hizmetler/dogalgaz-tesisati</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://yildizmekanik.com.tr/hizmetler/sihhi-tesisat</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://yildizmekanik.com.tr/hizmetler/kat-kaloriferi-sistemleri</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://yildizmekanik.com.tr/hizmetler/klima-sistemleri</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://yildizmekanik.com.tr/hizmetler/kombi-sistemleri</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://yildizmekanik.com.tr/hizmetler/kazan-sistemleri</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://yildizmekanik.com.tr/hizmetler/yerden-isitma</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 
   <url>
@@ -24,5 +65,4 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
 </urlset>

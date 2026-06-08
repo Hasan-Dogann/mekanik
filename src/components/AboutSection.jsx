@@ -9,7 +9,7 @@ function AboutSection() {
             {aboutContent.title}
           </p>
           <h2 className="mb-5 text-2xl font-bold text-slate-900 md:text-4xl">
-            Yerel deneyimle pratik ve güven veren mekanik hizmet
+            Yerel deneyimle pratik ve güven veren tesisat hizmeti
           </h2>
           <p className="max-w-3xl text-base leading-8 text-slate-600 md:text-lg">
             {aboutContent.description}

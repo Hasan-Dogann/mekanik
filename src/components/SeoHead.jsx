@@ -60,14 +60,14 @@ function SeoHead({
   );
 
   useEffect(() => {
-    const origin = window.location.origin;
+    const origin = window.location.origin || siteSettings.siteUrl;
     const canonicalUrl = `${origin}${location.pathname}`;
     const imageUrl = toAbsoluteUrl(origin, image);
     const pageTitle = title || seoDefaults.title;
     const pageDescription = description || seoDefaults.description;
     const pageKeywords = keywordsContent || seoDefaults.keywords.join(", ");
 
-    document.documentElement.lang = "tr";
+    document.documentElement.lang = "tr-TR";
     document.title = pageTitle;
 
     ensureMeta("name", "description", pageDescription);
@@ -90,7 +90,7 @@ function SeoHead({
     ensureMeta(
       "property",
       "og:image:alt",
-      `${siteSettings.companyName} Kağızman Kars mekanik hizmetleri`
+      `${siteSettings.companyName} Kağızman tesisat hizmetleri`
     );
 
     ensureMeta("name", "twitter:card", "summary_large_image");

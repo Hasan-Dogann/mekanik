@@ -17,12 +17,12 @@ function Footer() {
             {siteSettings.companyName}
           </p>
           <h2 className="mb-4 text-2xl font-bold text-slate-900">
-            Kağızman ve Kars çevresinde doğalgaz, tesisat ve ısıtma çözümleri
+            Kağızman ve Kars çevresinde doğalgaz, su tesisatı ve ısıtma çözümleri
           </h2>
           <p className="max-w-xl text-sm leading-7 text-slate-600">
-            Yerinde keşif, temiz işçilik ve düzgün uygulama anlayışıyla doğalgaz
-            tesisatı, sıhhi tesisat, kombi, klima, kazan sistemleri ve yerden
-            ısıtma hizmetleri sunuyoruz.
+            Yerinde keşif, temiz işçilik ve düzenli uygulama anlayışıyla
+            doğalgaz tesisatı, su tesisatı, sıhhi tesisat, petek döşeme, kombi,
+            klima, kazan sistemleri ve yerden ısıtma hizmetleri sunuyoruz.
           </p>
 
           <div className="mt-5 flex flex-wrap gap-2">

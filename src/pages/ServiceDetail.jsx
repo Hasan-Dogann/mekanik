@@ -46,21 +46,16 @@ function ServiceDetail() {
   return (
     <section className="min-h-screen bg-slate-100 px-4 py-8 md:px-6 md:py-12">
       <SeoHead
-        title={`${service.title} Kağızman Kars | ${siteSettings.companyName}`}
-        description={service.shortDescription}
-        keywords={[
-          `${service.title} Kağızman`,
-          `${service.title} Kars`,
-          `${service.title} fiyat bilgisi`,
-          `${service.title} hizmeti`,
-        ]}
+        title={`${service.seoTitle} | ${siteSettings.companyName}`}
+        description={service.seoDescription}
+        keywords={[...service.seoKeywords, ...service.relatedQueries]}
         structuredData={[
           buildLocalBusinessSchema(),
           buildServiceSchema(service),
           buildBreadcrumbSchema([
             { name: "Anasayfa", path: "/" },
             { name: "Hizmetler", path: "/hizmetler" },
-            { name: service.title, path: `/hizmetler/${service.id}` },
+            { name: service.searchTitle, path: `/hizmetler/${service.id}` },
           ]),
         ]}
       />
@@ -75,7 +70,7 @@ function ServiceDetail() {
             Hizmetler
           </Link>
           <span>/</span>
-          <span className="text-slate-700">{service.title}</span>
+          <span className="text-slate-700">{service.searchTitle}</span>
         </nav>
 
         <div className="mb-6">
@@ -91,23 +86,22 @@ function ServiceDetail() {
           <div className="overflow-hidden rounded-[2rem] border border-slate-200 bg-white shadow-sm">
             <img
               src={service.mediaUrl}
-              alt={`${service.title} görseli`}
+              alt={`${service.searchTitle} görseli`}
               className="h-[260px] w-full object-cover sm:h-[320px] md:h-[520px]"
             />
           </div>
 
           <div className="rounded-[2rem] border border-slate-200 bg-white p-6 shadow-sm md:p-8">
             <p className="mb-3 text-sm font-semibold uppercase tracking-[0.22em] text-orange-500">
-              {service.label}
+              {service.searchTitle}
             </p>
 
-            <h1 className="mb-5 text-3xl font-bold leading-tight text-slate-900 md:text-4xl">
+            <h1 className="mb-4 text-3xl font-bold leading-tight text-slate-900 md:text-4xl">
               {service.title}
             </h1>
 
             <p className="rounded-2xl bg-slate-50 px-4 py-3 text-sm font-medium text-slate-700">
-              Kağızman, Kars ve çevresinde {service.title.toLowerCase()} için
-              planlı, temiz ve güvenilir uygulama desteği sunuyoruz.
+              {service.shortDescription}
             </p>
 
             <p className="mt-6 text-base leading-8 text-slate-700 md:text-lg">
@@ -125,6 +119,22 @@ function ServiceDetail() {
                   </li>
                 ))}
               </ul>
+            </div>
+
+            <div className="mt-6 rounded-3xl border border-slate-200 bg-white p-5">
+              <h2 className="mb-4 text-lg font-semibold text-slate-900">
+                Bu hizmet için sık aranan ifadeler
+              </h2>
+              <div className="flex flex-wrap gap-3">
+                {service.relatedQueries.map((query) => (
+                  <span
+                    key={query}
+                    className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-medium text-slate-700"
+                  >
+                    {query}
+                  </span>
+                ))}
+              </div>
             </div>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

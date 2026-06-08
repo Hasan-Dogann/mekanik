@@ -60,7 +60,9 @@ function HeroSection() {
               <div className="mb-2.5 flex h-10 w-10 items-center justify-center rounded-2xl bg-orange-500/15 text-orange-300">
                 <Clock3 size={18} />
               </div>
-              <h2 className="mb-2 text-base font-semibold md:text-lg">Hızlı geri dönüş</h2>
+              <h2 className="mb-2 text-base font-semibold md:text-lg">
+                Hızlı geri dönüş
+              </h2>
               <p className="text-sm leading-6 text-slate-200">
                 Arıza, keşif ve yeni uygulama ihtiyaçlarında süreci geciktirmeden
                 net yanıt veriyoruz.
@@ -75,8 +77,8 @@ function HeroSection() {
                 Temiz ve güvenilir işçilik
               </h2>
               <p className="text-sm leading-6 text-slate-200">
-                Uygulama sırasında çalışma alanını korur, anlaşılır ve düzenli
-                bir süreç yönetiriz.
+                Uygulama sırasında çalışma alanını korur, anlaşılır ve düzenli bir
+                süreç yönetiriz.
               </p>
             </div>
 
@@ -84,7 +86,9 @@ function HeroSection() {
               <div className="mb-2.5 flex h-10 w-10 items-center justify-center rounded-2xl bg-orange-500/15 text-orange-300">
                 <MapPin size={18} />
               </div>
-              <h2 className="mb-2 text-base font-semibold md:text-lg">{siteSettings.serviceArea}</h2>
+              <h2 className="mb-2 text-base font-semibold md:text-lg">
+                {siteSettings.serviceArea}
+              </h2>
               <p className="text-sm leading-6 text-slate-200">
                 Kağızman, Kars ve çevresindeki ihtiyaçlara uygun yerel çözümler
                 sunuyoruz.
@@ -102,8 +106,8 @@ function HeroSection() {
               </p>
             </div>
             <p className="text-sm leading-6 text-slate-200">
-              Doğalgaz tesisatı, sıhhi tesisat, kombi sistemleri, klima sistemleri,
-              kazan sistemleri, kat kaloriferi ve yerden ısıtma uygulamaları.
+              Doğalgaz tesisatı, su tesisatı, sıhhi tesisat, petek döşeme, kombi
+              alt yapısı, klima, kazan sistemleri ve yerden ısıtma uygulamaları.
             </p>
           </div>
         </div>

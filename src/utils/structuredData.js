@@ -23,11 +23,11 @@ function normalizePhoneNumber(phone) {
 }
 
 export function getSiteOrigin() {
-  if (typeof window !== "undefined") {
+  if (typeof window !== "undefined" && window.location?.origin) {
     return window.location.origin;
   }
 
-  return "";
+  return siteSettings.siteUrl;
 }
 
 export function toAbsoluteUrl(pathOrUrl) {
@@ -40,23 +40,18 @@ export function toAbsoluteUrl(pathOrUrl) {
   }
 
   const origin = getSiteOrigin();
-
-  if (!origin) {
-    return pathOrUrl;
-  }
-
   return `${origin}${pathOrUrl.startsWith("/") ? pathOrUrl : `/${pathOrUrl}`}`;
 }
 
 export function buildLocalBusinessSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": ["Plumber", "LocalBusiness"],
     name: siteSettings.companyName,
     url: toAbsoluteUrl("/"),
     image: [toAbsoluteUrl(siteSettings.defaultShareImage)],
     description:
-      "Kağızman, Kars ve çevresinde doğalgaz tesisatı, sıhhi tesisat, kombi sistemleri, klima, kazan sistemleri ve yerden ısıtma hizmetleri sunan yerel mekanik işletme.",
+      "Kağızman ve Kars çevresinde su tesisatı, doğalgaz tesisatı, sıhhi tesisat, petek döşeme, kombi alt yapısı ve yerden ısıtma hizmetleri sunan yerel mekanik işletme.",
     telephone: normalizePhoneNumber(siteSettings.phoneHref),
     email: siteSettings.email,
     areaServed: serviceAreas.map((item) => ({
@@ -79,6 +74,19 @@ export function buildLocalBusinessSchema() {
     },
     hasMap: siteSettings.googleMapsUrl,
     knowsAbout: serviceCategories,
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Kağızman tesisat ve mekanik hizmetleri",
+      itemListElement: services.map((service) => ({
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: service.searchTitle,
+          serviceType: service.title,
+          url: toAbsoluteUrl(`/hizmetler/${service.id}`),
+        },
+      })),
+    },
   };
 }
 
@@ -114,11 +122,11 @@ export function buildServicesItemListSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Yıldız Mekanik hizmet listesi",
+    name: "Kağızman tesisat hizmetleri",
     itemListElement: services.map((service, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      name: service.title,
+      name: service.searchTitle,
       url: toAbsoluteUrl(`/hizmetler/${service.id}`),
     })),
   };
@@ -128,7 +136,7 @@ export function buildServiceSchema(service) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: `${service.title} - ${siteSettings.district} / ${siteSettings.city}`,
+    name: service.searchTitle,
     serviceType: service.title,
     description: service.fullDescription,
     areaServed: serviceAreas.map((item) => ({
@@ -138,7 +146,7 @@ export function buildServiceSchema(service) {
     image: toAbsoluteUrl(service.mediaUrl),
     url: toAbsoluteUrl(`/hizmetler/${service.id}`),
     provider: {
-      "@type": "LocalBusiness",
+      "@type": ["Plumber", "LocalBusiness"],
       name: siteSettings.companyName,
       telephone: normalizePhoneNumber(siteSettings.phoneHref),
       address: {
